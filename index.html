@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devine le pays</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <nav class="regions-nav" aria-label="Sélection de région">
+        <h1>Régions</h1>
+        <ul class="regions-list">
+            <li><a class="region-link is-active" href="#toutes" data-region="all">Toutes</a></li>
+            <li><a class="region-link" href="#europe" data-region="europe">Europe</a></li>
+            <li><a class="region-link" href="#ameriques" data-region="americas">Amériques</a></li>
+            <li><a class="region-link" href="#oceanie" data-region="oceania">Océanie</a></li>
+            <li><a class="region-link" href="#asie" data-region="asia">Asie</a></li>
+            <li><a class="region-link" href="#afrique" data-region="africa">Afrique</a></li>
+        </ul>
+    </nav>
+
+    <main class="quiz-page" id="toutes">
+        <div id="question-text">Selectionner un pays !</div>
+        <section class="flag-panel" aria-live="polite">
+            <img id="flag" class="flag-image" alt="Drapeau à deviner">
+            <div id="flag-placeholder" class="flag-placeholder">Sélectionnez une région</div>
+        </section>
+
+        <section class="proposals" aria-label="Propositions">
+            <h2>Propositions</h2>
+            <p id="score-display">Score : <span id="score">0</span></p>
+            <form id="answers-form">
+                <div id="answers"></div>
+                <button id="submit-answer" type="submit">Ma réponse</button>
+            </form>
+            <p id="feedback" aria-live="polite"></p>
+        </section>
+    </main>
+</body>
+</html>
