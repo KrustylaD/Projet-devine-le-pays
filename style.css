@@ -8,9 +8,7 @@
 	--text: #334155;
 }
 
-html {
-    height: 100%;
-}
+
 
 
 body {
@@ -33,11 +31,7 @@ body {
     flex-wrap: wrap;
 }
 
-.regions-nav h1 {
-    font-size: 1.7rem;
-    font-weight: 700;
-    color: #374151;
-}
+
 
 .regions-list {
     list-style: none;
@@ -72,34 +66,18 @@ body {
 }
 
 .flag-panel {
-    width: min(100%, 480px);
-    height: min(34vh, 290px);
+    width: clamp(220px, 50vmin, 360px);
+    aspect-ratio: 1 / 1;
     border: 2px solid rgba(70, 83, 100, 0.35);
     background: rgba(255, 255, 255, 0.15);
     position: relative;
     display: grid;
     place-items: center;
-    padding: 10px;
+    padding: 14px;
     overflow: hidden;
 }
 
-.flag-image {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    object-position: center;
-    display: none;
-}
 
-.flag-placeholder {
-    position: absolute;
-    inset: 0;
-    display: grid;
-    place-items: center;
-    font-size: 1.8rem;
-    color: rgba(74, 84, 104, 0.7);
-    font-weight: 600;
-}
 
 .proposals {
     width: min(100%, 320px);
@@ -134,13 +112,6 @@ body {
     margin-bottom: 10px;
 }
 
-.answer-option {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    color: #f2f6ff;
-    font-size: 0.95rem;
-}
 
 #submit-answer {
     border: none;
@@ -152,13 +123,6 @@ body {
     cursor: pointer;
     display: block;
     margin: 0 auto;
-}
-
-#feedback {
-    min-height: 1.2em;
-    margin-top: 10px;
-    text-align: center;
-    font-weight: 700;
 }
 
 

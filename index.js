@@ -35,7 +35,7 @@ function showQuestion() {
 }
 
 function showFlag(country) {
-    flagImage.src = country.flags.svg;
+    flagImage.src = country.flags?.png || country.flags?.svg || '';
     flagImage.alt = `Drapeau de ${getCountryName(country)}`;
     flagImage.style.display = 'block';
     flagPlaceholder.style.display = 'none';
